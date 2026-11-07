@@ -1,5 +1,3 @@
-# Accessing an Export from Several Machines
-
 Several machines can read the same export at the same time without problems. As soon as anyone writes, every client that has the device mounted is at risk of seeing stale or corrupted data.
 
 ## Number of clients

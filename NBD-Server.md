@@ -1,5 +1,3 @@
-# NBD Server
-
 [`NBDServer`](https://pschatzmann.github.io/TinyNBD/classnbd_1_1_n_b_d_server.html) exports storage attached to an Arduino (typically an ESP32) as a Network Block Device. Any Arduino server that provides `accept()` works, for example `WiFiServer`, `NetworkServer` or `EthernetServer`.
 
 nbd (Network Block Device) is a simple TCP protocol that makes a remote disk look like a local one. The server exports raw storage as a list of fixed-size blocks, and the client reads and writes these blocks by offset. Unlike a network file system such as SMB or NFS, the server knows nothing about files: the client sees a plain disk (e.g. `/dev/nbd0` on Linux) and can partition it, format it and mount it with any file system. nbd is built into the Linux kernel and is supported by qemu and nbdkit.
@@ -101,5 +99,5 @@ To access the server from another Arduino, use the [nbd client](NBD-Client).
 
 - [Configuration](Configuration): compile-time limits, buffer size, timeout and namespace options.
 - [Usage Notes](Usage-Notes): SD card access, flash wear, performance and security. Read this before using the library.
-- [Accessing an Export from Several Machines](Multiple-Clients): what is safe when several clients share an export.
-- [Running on the Desktop](Desktop): running the server on Linux, macOS and Windows with the Arduino Emulator.
+- [Accessing an Export from Several Machines](Accessing-an-Export-from-Several-Machines): what is safe when several clients share an export.
+- [Running on the Desktop](Running-on-the-Desktop): running the server on Linux, macOS and Windows with the Arduino Emulator.

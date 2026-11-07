@@ -1,5 +1,3 @@
-# TinyFATFS
-
 [TinyFATFS](https://github.com/pschatzmann/TinyFATFS) is a separate library that provides a FAT file system on top of a block driver. TinyNBD does not include it. The two libraries meet in two classes, one on each side of the network connection.
 
 ## Overview
@@ -78,12 +76,12 @@ The host string and export name are stored by pointer, so they must remain valid
 
 - **Server side ([`FatIOBlockDevice`](https://pschatzmann.github.io/TinyNBD/classnbd_1_1_fat_i_o_block_device.html))**: TinyFATFS `src` folder on the include path. Not included by `NBD.h`.
 - **Client side (`NBDClientIO`)**: TinyFATFS `src` folder and this library's `src` folder on the include path. The driver includes `nbd-client/NBDClient.h`.
-- **Desktop test**: `tests/fatio-test` is built when TinyFATFS is found. See [desktop](Desktop) for the search order.
+- **Desktop test**: `tests/fatio-test` is built when TinyFATFS is found. See [desktop](Running-on-the-Desktop) for the search order.
 
 ## Cautions
 
 - Running both sides on one device gives two file system layers. The NBD client sees a FAT volume inside a raw disk, and the FAT inside the export is unaware of the client.
-- Do not mount the same export on two clients at the same time. See [multiple clients](Multiple-Clients).
+- Do not mount the same export on two clients at the same time. See [multiple clients](Accessing-an-Export-from-Several-Machines).
 - Flash and SD wear apply to FAT volumes stored on those media. See [notes](Usage-Notes).
 
 ## Related documents

@@ -1,5 +1,3 @@
-# LittleFS
-
 [LittleFS](https://github.com/littlefs-project/littlefs) is a small fail-safe file system designed for microcontrollers. TinyNBD does not include it. NBD only transports blocks, so LittleFS can be used on either side of the connection: on the device that holds the storage, or on the device that mounts the export.
 
 ## Overview
@@ -117,7 +115,7 @@ A file system can only be mounted if both sides agree on these points:
 
 ## Cautions
 
-- Do not mount the same export with write access on two clients at the same time. See [multiple clients](Multiple-Clients).
+- Do not mount the same export with write access on two clients at the same time. See [multiple clients](Accessing-an-Export-from-Several-Machines).
 - A failed mount with `formatIfNeeded` set to `true` erases the export. Use `false` for exports with valuable content.
 - Flash wear applies to LittleFS partitions which are exported with write access. See [notes](Usage-Notes).
 - The example's `partitions.csv` is for 4 MB flash. The first upload with it changes the partition layout, so data in the old `spiffs` partition is lost.

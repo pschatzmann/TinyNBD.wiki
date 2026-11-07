@@ -1,5 +1,3 @@
-# NBD Client
-
 [`NBDClient`](https://pschatzmann.github.io/TinyNBD/classnbd_1_1_n_b_d_client.html) connects to an NBD server (for example another Arduino running this library, or `nbd-server` on a desktop) and reads and writes its exports. It works with any Arduino `Client` (`WiFiClient`, `NetworkClient`, `EthernetClient`).
 
 ## Usage
@@ -76,7 +74,7 @@ The adapter doesn't own the client, so keep the [`NBDClient`](https://pschatzman
 
 ## Testing against a server
 
-- Desktop: start `nbd-server-ramdisk-desktop` (see [desktop.md](Desktop)) and connect the client to `localhost`.
+- Desktop: start `nbd-server-ramdisk-desktop` (see [desktop.md](Running-on-the-Desktop)) and connect the client to `localhost`.
 - Linux: `nbd-client -l <host>` lists the exports of a server; `qemu-io -f raw nbd://<host>:10809/<export>` can read and write them for comparison.
 - Use a scratch export when testing writes.
 

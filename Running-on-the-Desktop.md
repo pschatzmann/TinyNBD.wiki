@@ -1,5 +1,3 @@
-# Running on the Desktop
-
 The library also runs on Linux, macOS and Windows on top of the [Arduino Emulator](https://github.com/pschatzmann/Arduino-Emulator), which provides the Arduino API (including `WiFiServer`/`WiFiClient`) on the desktop. This is useful to:
 
 - develop and debug sketches without flashing an ESP32,

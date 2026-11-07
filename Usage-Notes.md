@@ -1,5 +1,3 @@
-# Usage Notes
-
 ## SD cards
 
 - Don't use a card's file system from the sketch while a client has the raw device mounted ([`SDBlockDevice`](https://pschatzmann.github.io/TinyNBD/classnbd_1_1_s_d_block_device.html), [`SDMMCBlockDevice`](https://pschatzmann.github.io/TinyNBD/classnbd_1_1_s_d_m_m_c_block_device.html)). The client doesn't notice changes made by the sketch, and the sketch doesn't notice changes made by the client. Both sides can corrupt the file system.
@@ -7,7 +5,7 @@
 
 ## Sharing an export
 
-Several machines can safely share an export only if it is read-only. See [multiple-clients.md](Multiple-Clients).
+Several machines can safely share an export only if it is read-only. See [multiple-clients.md](Accessing-an-Export-from-Several-Machines).
 
 ## Flash partitions
 
